@@ -1,5 +1,5 @@
 import React from 'react';
-import photo from '../assets/onkar_bhojane.jpg';
+import photo from '../assets/Onkar_Bhojane.jpg';
 
 const Hero = () => {
   return (
